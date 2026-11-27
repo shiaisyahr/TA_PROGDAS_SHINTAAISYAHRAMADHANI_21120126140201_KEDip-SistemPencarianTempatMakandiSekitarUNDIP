@@ -1,0 +1,14 @@
+class TempatMakan:
+    def __init__(self, nama, alamat, kategori,harga):
+        self.nama = nama
+        self.alamat = alamat
+        self.kategori = kategori
+        self.harga = harga
+
+    def tampilan_info(self):
+        return (
+            f"Nama: {self.nama}\n"
+            f"Alamat: {self.alamat}\n"
+            f"Kategori: {self.kategori}\n"
+            f"Harga: {self.harga}\n"
+        )
