@@ -1,9 +1,10 @@
 class TempatMakan:
-    def __init__(self, nama, alamat, kategori,harga):
+    def __init__(self, nama, alamat, kategori, harga, gambar):
         self.nama = nama
         self.alamat = alamat
         self.kategori = kategori
         self.harga = harga
+        self.gambar = gambar
 
     def tampilan_info(self):
         return (
