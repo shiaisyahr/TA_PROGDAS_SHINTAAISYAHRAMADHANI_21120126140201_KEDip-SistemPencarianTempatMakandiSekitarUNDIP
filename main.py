@@ -1,4 +1,3 @@
-
 import tkinter as tk
 from tkinter import ttk, messagebox
 from PIL import Image, ImageTk
@@ -304,7 +303,7 @@ menu_kategori = ttk.Combobox(
     values=[
         "Semua Kategori",
         "Warung Makan",
-        "Kafe",
+        "Coffee",
         "Fast Food"
     ],
     state="readonly",
