@@ -1,3 +1,4 @@
+#Modul 1 Variabel, Tipe Data, dan Array & Modul 5 OOP 1 
 from model.tempat_makan import TempatMakan
 
 daftar_tempat_makan = [

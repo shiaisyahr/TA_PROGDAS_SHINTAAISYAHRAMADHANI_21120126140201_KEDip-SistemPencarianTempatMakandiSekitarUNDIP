@@ -1,3 +1,4 @@
+# Modul 1 Variabel, Tipe Data, dan Array & Modul 4 Function dan Method & Modul 5 OOP 1
 class TempatMakan:
     def __init__(self, nama, alamat, kategori, harga, gambar):
         self.nama = nama

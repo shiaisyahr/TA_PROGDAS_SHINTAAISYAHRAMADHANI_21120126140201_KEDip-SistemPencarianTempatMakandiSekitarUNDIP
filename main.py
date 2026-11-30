@@ -1,31 +1,25 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
 from PIL import Image, ImageTk
-import os
 
 from data.data_tempat_makan import daftar_tempat_makan
 
 # Warna aplikasi KEDip
-BG = "#F3F6FA"
-DARK_BLUE = "#29364F"
-BLUE = "#637A9B"
-LIGHT_BLUE = "#B9C8D9"
-WHITE = "#FFFFFF"
-TEXT = "#29364F"
-GRAY = "#777777"
-BORDER = "#DCE3EB"
+BG = "#F3F6FA" #background color
+DARK_BLUE = "#29364F" #header color
+BLUE = "#637A9B" #warna tombol dan teks kategori
+WHITE = "#FFFFFF" #warna latar belakang
+TEXT = "#29364F" #warna tulisan dan kolom pencarian
+GRAY = "#777777" #warna teks tambahan
+BORDER = "#DCE3EB" #warna border kartu tempat makan
 
 
 # Fungsi menampilkan detail tempat makan
 def tampilkan_detail(tempat):
-    informasi = (
-        f"Nama: {tempat.nama}\n\n"
-        f"Alamat: {tempat.alamat}\n\n"
-        f"Kategori: {tempat.kategori}\n\n"
-        f"Harga: {tempat.harga}"
+    messagebox.showinfo(
+        "Detail Tempat Makan",
+        tempat.tampilan_info()
     )
-
-    messagebox.showinfo("Detail Tempat Makan", informasi)
 
 
 # Fungsi menampilkan kartu tempat makan
@@ -228,7 +222,7 @@ tk.Label(
     text="Kuliner di Sekitar UNDIP",
     font=("Century Gothic", 12),
     bg=DARK_BLUE,
-    fg="#DCE3EB"
+    fg=BORDER
 ).pack(anchor="w")
 
 # Bagian utama
