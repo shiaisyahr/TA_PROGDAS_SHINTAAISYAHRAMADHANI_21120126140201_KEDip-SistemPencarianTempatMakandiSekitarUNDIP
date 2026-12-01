@@ -13,14 +13,12 @@ TEXT = "#29364F" #warna tulisan dan kolom pencarian
 GRAY = "#777777" #warna teks tambahan
 BORDER = "#DCE3EB" #warna border kartu tempat makan
 
-
 # Fungsi menampilkan detail tempat makan
 def tampilkan_detail(tempat):
     messagebox.showinfo(
         "Detail Tempat Makan",
         tempat.tampilan_info()
     )
-
 
 # Fungsi menampilkan kartu tempat makan
 def tampilkan_kartu(data):
@@ -137,7 +135,6 @@ def tampilkan_kartu(data):
     frame_kartu.grid_columnconfigure(0, weight=1)
     frame_kartu.grid_columnconfigure(1, weight=1)
 
-
 # Fungsi pencarian dan filter kategori
 def proses_pencarian():
     kata_kunci = entry_pencarian.get().strip().lower()
@@ -158,15 +155,12 @@ def proses_pencarian():
 
     tampilkan_kartu(hasil)
 
-
 # Membuat jendela utama
 root = tk.Tk()
 root.title("KEDip - Kuliner di Sekitar UNDIP")
 root.geometry("950x750")
 root.minsize(750, 600)
 root.configure(bg=BG)
-
-
 
 # Header aplikasi
 header = tk.Frame(
@@ -275,7 +269,6 @@ tk.Button(
     command=proses_pencarian
 ).pack(side="right", ipadx=18, ipady=7)
 
-
 # Filter kategori
 pilihan_kategori = tk.StringVar(
     value="Semua Kategori"
@@ -306,7 +299,6 @@ menu_kategori = ttk.Combobox(
 
 menu_kategori.pack(anchor="w", pady=(0, 20))
 
-
 # Judul hasil pencarian
 tk.Label(
     konten,
@@ -315,7 +307,6 @@ tk.Label(
     bg=BG,
     fg=TEXT
 ).pack(anchor="w", pady=(0, 8))
-
 
 # Area kartu tempat makan dengan scrollbar
 area_scroll = tk.Frame(konten, bg=BG)
@@ -348,19 +339,16 @@ window_kartu = canvas.create_window(
     anchor="nw"
 )
 
-
 # Mengatur area scroll
 def atur_scroll(event):
     canvas.configure(
         scrollregion=canvas.bbox("all")
     )
 
-
 frame_kartu.bind(
     "<Configure>",
     atur_scroll
 )
-
 
 # Menyesuaikan lebar kartu
 def atur_lebar(event):
@@ -369,12 +357,10 @@ def atur_lebar(event):
         width=event.width
     )
 
-
 canvas.bind(
     "<Configure>",
     atur_lebar
 )
-
 
 # Scroll menggunakan roda mouse
 def scroll_mouse(event):
@@ -383,7 +369,6 @@ def scroll_mouse(event):
         "units"
     )
 
-
 canvas.bind_all(
     "<MouseWheel>",
     scroll_mouse
@@ -391,7 +376,6 @@ canvas.bind_all(
 
 canvas.pack(side="left", fill="both", expand=True)
 scrollbar.pack(side="right", fill="y")
-
 
 # Menampilkan seluruh tempat makan saat aplikasi dibuka
 tampilkan_kartu(daftar_tempat_makan)
